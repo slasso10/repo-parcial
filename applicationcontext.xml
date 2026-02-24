@@ -1,0 +1,98 @@
+<!-- ============================================================
+     applicationContext.xml - CONFIGURACIÓN XML COMPLETA
+     Archivo ubicado en: src/main/resources/applicationContext.xml
+     ============================================================ -->
+
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xmlns:context="http://www.springframework.org/schema/context"
+       xmlns:aop="http://www.springframework.org/schema/aop"
+       xsi:schemaLocation="
+           http://www.springframework.org/schema/beans
+           http://www.springframework.org/schema/beans/spring-beans.xsd
+           http://www.springframework.org/schema/context
+           http://www.springframework.org/schema/context/spring-context.xsd
+           http://www.springframework.org/schema/aop
+           http://www.springframework.org/schema/aop/spring-aop.xsd">
+
+    <!-- ========================================================
+         ACTIVAR ANOTACIONES (si usas @Autowired, @Value, etc.)
+         Sin esto, las anotaciones en las clases son ignoradas.
+         ======================================================== -->
+    <context:annotation-config/>
+
+    <!-- ========================================================
+         COMPONENT SCAN - alternativa a declarar cada bean
+         Escanea el paquete y registra clases con @Component,
+         @Service, @Repository, @Controller
+         ======================================================== -->
+    <context:component-scan base-package="com.example"/>
+
+    <!-- ========================================================
+         CARGAR PROPERTIES DESDE ARCHIVO
+         Luego usable con @Value("${prop.name}") o ${prop.name} en XML
+         ======================================================== -->
+    <context:property-placeholder location="classpath:application.properties"/>
+
+    <!-- ========================================================
+         BEAN SIMPLE
+         ======================================================== -->
+    <bean id="employeeDao" class="com.example.dao.EmployeeDaoImpl"/>
+
+    <!-- ========================================================
+         BEAN CON SETTER INJECTION
+         <property> llama al setter correspondiente (setName, setId)
+         ======================================================== -->
+    <bean id="employeeService" class="com.example.service.EmployeeServiceImpl">
+        <property name="dao" ref="employeeDao"/>        <!-- ref = referencia a otro bean -->
+        <property name="appName" value="MiApp"/>        <!-- value = valor literal -->
+        <property name="timeout" value="30"/>
+    </bean>
+
+    <!-- ========================================================
+         BEAN CON CONSTRUCTOR INJECTION
+         <constructor-arg> pasa argumentos al constructor
+         ======================================================== -->
+    <bean id="departmentService" class="com.example.service.DepartmentServiceImpl">
+        <constructor-arg ref="employeeDao"/>            <!-- por tipo/posición -->
+        <constructor-arg name="name" value="IT"/>       <!-- por nombre -->
+        <constructor-arg index="2" value="100"/>        <!-- por índice -->
+    </bean>
+
+    <!-- ========================================================
+         LIFECYCLE: init-method y destroy-method
+         Equivalente a @PostConstruct / @PreDestroy pero en XML
+         ======================================================== -->
+    <bean id="resourceService"
+          class="com.example.service.ResourceService"
+          init-method="init"          <!-- se llama después de inyección -->
+          destroy-method="cleanup">   <!-- se llama al cerrar contexto -->
+        <property name="dao" ref="employeeDao"/>
+    </bean>
+
+    <!-- ========================================================
+         BEAN SCOPE
+         singleton (default): una sola instancia
+         prototype: nueva instancia en cada getBean()
+         ======================================================== -->
+    <bean id="singletonBean"
+          class="com.example.MyBean"
+          scope="singleton"/>
+
+    <bean id="prototypeBean"
+          class="com.example.MyBean"
+          scope="prototype"/>
+
+    <!-- ========================================================
+         INYECCIÓN CON SpEL EN XML
+         ======================================================== -->
+    <bean id="numberGuess" class="com.example.NumberGuess">
+        <property name="randomNumber" value="#{ T(java.lang.Math).random() * 100.0 }"/>
+    </bean>
+
+    <!-- ========================================================
+         ACTIVAR AOP (con AspectJ auto-proxy)
+         ======================================================== -->
+    <aop:aspectj-autoproxy/>
+
+</beans>

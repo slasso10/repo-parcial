@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans
+        https://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!--
+        CONFIGURACIÓN XML DE SPRING — PATRÓN DEL PROFESOR
+        
+        ORDEN IMPORTANTE: primero los beans sin dependencias,
+        luego los que dependen de ellos.
+        
+        Bean simple (no depende de nadie):
+          <bean id="..." class="..." init-method="init"/>
+        
+        Bean con Setter Injection (depende de otro):
+          <bean id="..." class="...">
+              <property name="campo" ref="idDelOtroBean"/>
+          </bean>
+        
+        Bean con Constructor Injection (depende de otro):
+          <bean id="..." class="...">
+              <constructor-arg ref="idDelOtroBean"/>
+          </bean>
+    -->
+
+    <!-- 1. MeasurementRepository: no tiene dependencias, va primero -->
+    <bean id="measurementRepository"
+          class="co.icesi.repository.MeasurementRepository"
+          init-method="init">
+    </bean>
+
+    <!-- 2. DeviceRepository: tampoco tiene dependencias de otros beans -->
+    <bean id="deviceRepository"
+          class="co.icesi.repository.DeviceRepository"
+          init-method="init">
+    </bean>
+
+    <!--
+        3. DeviceService: depende de AMBOS repositories
+           → Setter Injection con <property>
+           → "repository" en property name = setRepository() en Java
+           → ref="deviceRepository" = id del bean de arriba
+    -->
+    <bean id="deviceService"
+          class="co.icesi.service.DeviceService">
+        <property name="deviceRepository" ref="deviceRepository"/>
+        <property name="measurementRepository" ref="measurementRepository"/>
+    </bean>
+
+</beans>

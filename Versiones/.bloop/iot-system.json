@@ -1,0 +1,380 @@
+{
+    "version": "1.4.0",
+    "project": {
+        "name": "iot-system",
+        "directory": "C:\\workspace\\Semestre 6\\Compunet-II\\Repo Parcial\\Versiones",
+        "workspaceDir": "C:\\workspace\\Semestre 6\\Compunet-II\\Repo Parcial\\Versiones",
+        "sources": [
+            
+        ],
+        "dependencies": [
+            
+        ],
+        "classpath": [
+            "C:\\workspace\\Semestre 6\\Compunet-II\\Repo Parcial\\Versiones\\target\\classes",
+            "C:\\Users\\ASUS\\.m2\\repository\\jakarta\\servlet\\jakarta.servlet-api\\6.0.0\\jakarta.servlet-api-6.0.0.jar",
+            "C:\\Users\\ASUS\\.m2\\repository\\org\\springframework\\spring-context\\6.2.2\\spring-context-6.2.2.jar",
+            "C:\\Users\\ASUS\\.m2\\repository\\org\\springframework\\spring-aop\\6.2.2\\spring-aop-6.2.2.jar",
+            "C:\\Users\\ASUS\\.m2\\repository\\org\\springframework\\spring-beans\\6.2.2\\spring-beans-6.2.2.jar",
+            "C:\\Users\\ASUS\\.m2\\repository\\org\\springframework\\spring-core\\6.2.2\\spring-core-6.2.2.jar",
+            "C:\\Users\\ASUS\\.m2\\repository\\org\\springframework\\spring-jcl\\6.2.2\\spring-jcl-6.2.2.jar",
+            "C:\\Users\\ASUS\\.m2\\repository\\org\\springframework\\spring-expression\\6.2.2\\spring-expression-6.2.2.jar",
+            "C:\\Users\\ASUS\\.m2\\repository\\io\\micrometer\\micrometer-observation\\1.14.3\\micrometer-observation-1.14.3.jar",
+            "C:\\Users\\ASUS\\.m2\\repository\\io\\micrometer\\micrometer-commons\\1.14.3\\micrometer-commons-1.14.3.jar",
+            "C:\\Users\\ASUS\\.m2\\repository\\org\\springframework\\spring-web\\6.2.2\\spring-web-6.2.2.jar",
+            "C:\\Users\\ASUS\\.m2\\repository\\jakarta\\annotation\\jakarta.annotation-api\\2.0.0\\jakarta.annotation-api-2.0.0.jar",
+            "C:\\Users\\ASUS\\.m2\\repository\\com\\google\\code\\gson\\gson\\2.10.1\\gson-2.10.1.jar"
+        ],
+        "out": "C:\\workspace\\Semestre 6\\Compunet-II\\Repo Parcial\\Versiones\\target",
+        "classesDir": "C:\\workspace\\Semestre 6\\Compunet-II\\Repo Parcial\\Versiones\\target\\classes",
+        "resources": [
+            "C:\\workspace\\Semestre 6\\Compunet-II\\Repo Parcial\\Versiones\\src\\main\\resources"
+        ],
+        "java": {
+            "options": [
+                "-g",
+                "-target",
+                "17",
+                "-source",
+                "17",
+                "-encoding",
+                "UTF-8"
+            ]
+        },
+        "test": {
+            "frameworks": [
+                {
+                    "names": [
+                        "com.novocode.junit.JUnitFramework"
+                    ]
+                },
+                {
+                    "names": [
+                        "org.scalatest.tools.Framework",
+                        "org.scalatest.tools.ScalaTestFramework"
+                    ]
+                },
+                {
+                    "names": [
+                        "org.scalacheck.ScalaCheckFramework"
+                    ]
+                },
+                {
+                    "names": [
+                        "org.specs.runner.SpecsFramework",
+                        "org.specs2.runner.Specs2Framework",
+                        "org.specs2.runner.SpecsFramework"
+                    ]
+                },
+                {
+                    "names": [
+                        "utest.runner.Framework"
+                    ]
+                },
+                {
+                    "names": [
+                        "munit.Framework"
+                    ]
+                },
+                {
+                    "names": [
+                        "mill.testng.TestNGFramework"
+                    ]
+                }
+            ],
+            "options": {
+                "excludes": [
+                    
+                ],
+                "arguments": [
+                    {
+                        "args": [
+                            "-v",
+                            "-a"
+                        ],
+                        "framework": {
+                            "names": [
+                                "com.novocode.junit.JUnitFramework"
+                            ]
+                        }
+                    }
+                ]
+            }
+        },
+        "platform": {
+            "name": "jvm",
+            "config": {
+                "home": "C:\\Program Files\\Java\\jdk-21",
+                "options": [
+                    
+                ]
+            },
+            "mainClass": [
+                
+            ]
+        },
+        "resolution": {
+            "modules": [
+                {
+                    "organization": "org.junit.jupiter",
+                    "name": "junit-jupiter-api",
+                    "version": "5.10.0",
+                    "artifacts": [
+                        {
+                            "name": "junit-jupiter-api",
+                            "path": "C:\\Users\\ASUS\\.m2\\repository\\org\\junit\\jupiter\\junit-jupiter-api\\5.10.0\\junit-jupiter-api-5.10.0.jar"
+                        },
+                        {
+                            "name": "junit-jupiter-api",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\ASUS\\.m2\\repository\\org\\junit\\jupiter\\junit-jupiter-api\\5.10.0\\junit-jupiter-api-5.10.0-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.junit.platform",
+                    "name": "junit-platform-commons",
+                    "version": "1.10.0",
+                    "artifacts": [
+                        {
+                            "name": "junit-platform-commons",
+                            "path": "C:\\Users\\ASUS\\.m2\\repository\\org\\junit\\platform\\junit-platform-commons\\1.10.0\\junit-platform-commons-1.10.0.jar"
+                        },
+                        {
+                            "name": "junit-platform-commons",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\ASUS\\.m2\\repository\\org\\junit\\platform\\junit-platform-commons\\1.10.0\\junit-platform-commons-1.10.0-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.springframework",
+                    "name": "spring-web",
+                    "version": "6.2.2",
+                    "artifacts": [
+                        {
+                            "name": "spring-web",
+                            "path": "C:\\Users\\ASUS\\.m2\\repository\\org\\springframework\\spring-web\\6.2.2\\spring-web-6.2.2.jar"
+                        },
+                        {
+                            "name": "spring-web",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\ASUS\\.m2\\repository\\org\\springframework\\spring-web\\6.2.2\\spring-web-6.2.2-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.opentest4j",
+                    "name": "opentest4j",
+                    "version": "1.3.0",
+                    "artifacts": [
+                        {
+                            "name": "opentest4j",
+                            "path": "C:\\Users\\ASUS\\.m2\\repository\\org\\opentest4j\\opentest4j\\1.3.0\\opentest4j-1.3.0.jar"
+                        },
+                        {
+                            "name": "opentest4j",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\ASUS\\.m2\\repository\\org\\opentest4j\\opentest4j\\1.3.0\\opentest4j-1.3.0-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "io.micrometer",
+                    "name": "micrometer-commons",
+                    "version": "1.14.3",
+                    "artifacts": [
+                        {
+                            "name": "micrometer-commons",
+                            "path": "C:\\Users\\ASUS\\.m2\\repository\\io\\micrometer\\micrometer-commons\\1.14.3\\micrometer-commons-1.14.3.jar"
+                        },
+                        {
+                            "name": "micrometer-commons",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\ASUS\\.m2\\repository\\io\\micrometer\\micrometer-commons\\1.14.3\\micrometer-commons-1.14.3-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.springframework",
+                    "name": "spring-context",
+                    "version": "6.2.2",
+                    "artifacts": [
+                        {
+                            "name": "spring-context",
+                            "path": "C:\\Users\\ASUS\\.m2\\repository\\org\\springframework\\spring-context\\6.2.2\\spring-context-6.2.2.jar"
+                        },
+                        {
+                            "name": "spring-context",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\ASUS\\.m2\\repository\\org\\springframework\\spring-context\\6.2.2\\spring-context-6.2.2-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.springframework",
+                    "name": "spring-core",
+                    "version": "6.2.2",
+                    "artifacts": [
+                        {
+                            "name": "spring-core",
+                            "path": "C:\\Users\\ASUS\\.m2\\repository\\org\\springframework\\spring-core\\6.2.2\\spring-core-6.2.2.jar"
+                        },
+                        {
+                            "name": "spring-core",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\ASUS\\.m2\\repository\\org\\springframework\\spring-core\\6.2.2\\spring-core-6.2.2-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "jakarta.servlet",
+                    "name": "jakarta.servlet-api",
+                    "version": "6.0.0",
+                    "artifacts": [
+                        {
+                            "name": "jakarta.servlet-api",
+                            "path": "C:\\Users\\ASUS\\.m2\\repository\\jakarta\\servlet\\jakarta.servlet-api\\6.0.0\\jakarta.servlet-api-6.0.0.jar"
+                        },
+                        {
+                            "name": "jakarta.servlet-api",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\ASUS\\.m2\\repository\\jakarta\\servlet\\jakarta.servlet-api\\6.0.0\\jakarta.servlet-api-6.0.0-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.springframework",
+                    "name": "spring-jcl",
+                    "version": "6.2.2",
+                    "artifacts": [
+                        {
+                            "name": "spring-jcl",
+                            "path": "C:\\Users\\ASUS\\.m2\\repository\\org\\springframework\\spring-jcl\\6.2.2\\spring-jcl-6.2.2.jar"
+                        },
+                        {
+                            "name": "spring-jcl",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\ASUS\\.m2\\repository\\org\\springframework\\spring-jcl\\6.2.2\\spring-jcl-6.2.2-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "com.google.code.gson",
+                    "name": "gson",
+                    "version": "2.10.1",
+                    "artifacts": [
+                        {
+                            "name": "gson",
+                            "path": "C:\\Users\\ASUS\\.m2\\repository\\com\\google\\code\\gson\\gson\\2.10.1\\gson-2.10.1.jar"
+                        },
+                        {
+                            "name": "gson",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\ASUS\\.m2\\repository\\com\\google\\code\\gson\\gson\\2.10.1\\gson-2.10.1-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "io.micrometer",
+                    "name": "micrometer-observation",
+                    "version": "1.14.3",
+                    "artifacts": [
+                        {
+                            "name": "micrometer-observation",
+                            "path": "C:\\Users\\ASUS\\.m2\\repository\\io\\micrometer\\micrometer-observation\\1.14.3\\micrometer-observation-1.14.3.jar"
+                        },
+                        {
+                            "name": "micrometer-observation",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\ASUS\\.m2\\repository\\io\\micrometer\\micrometer-observation\\1.14.3\\micrometer-observation-1.14.3-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "jakarta.annotation",
+                    "name": "jakarta.annotation-api",
+                    "version": "2.0.0",
+                    "artifacts": [
+                        {
+                            "name": "jakarta.annotation-api",
+                            "path": "C:\\Users\\ASUS\\.m2\\repository\\jakarta\\annotation\\jakarta.annotation-api\\2.0.0\\jakarta.annotation-api-2.0.0.jar"
+                        },
+                        {
+                            "name": "jakarta.annotation-api",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\ASUS\\.m2\\repository\\jakarta\\annotation\\jakarta.annotation-api\\2.0.0\\jakarta.annotation-api-2.0.0-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.springframework",
+                    "name": "spring-beans",
+                    "version": "6.2.2",
+                    "artifacts": [
+                        {
+                            "name": "spring-beans",
+                            "path": "C:\\Users\\ASUS\\.m2\\repository\\org\\springframework\\spring-beans\\6.2.2\\spring-beans-6.2.2.jar"
+                        },
+                        {
+                            "name": "spring-beans",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\ASUS\\.m2\\repository\\org\\springframework\\spring-beans\\6.2.2\\spring-beans-6.2.2-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.springframework",
+                    "name": "spring-aop",
+                    "version": "6.2.2",
+                    "artifacts": [
+                        {
+                            "name": "spring-aop",
+                            "path": "C:\\Users\\ASUS\\.m2\\repository\\org\\springframework\\spring-aop\\6.2.2\\spring-aop-6.2.2.jar"
+                        },
+                        {
+                            "name": "spring-aop",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\ASUS\\.m2\\repository\\org\\springframework\\spring-aop\\6.2.2\\spring-aop-6.2.2-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.apiguardian",
+                    "name": "apiguardian-api",
+                    "version": "1.1.2",
+                    "artifacts": [
+                        {
+                            "name": "apiguardian-api",
+                            "path": "C:\\Users\\ASUS\\.m2\\repository\\org\\apiguardian\\apiguardian-api\\1.1.2\\apiguardian-api-1.1.2.jar"
+                        },
+                        {
+                            "name": "apiguardian-api",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\ASUS\\.m2\\repository\\org\\apiguardian\\apiguardian-api\\1.1.2\\apiguardian-api-1.1.2-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.springframework",
+                    "name": "spring-expression",
+                    "version": "6.2.2",
+                    "artifacts": [
+                        {
+                            "name": "spring-expression",
+                            "path": "C:\\Users\\ASUS\\.m2\\repository\\org\\springframework\\spring-expression\\6.2.2\\spring-expression-6.2.2.jar"
+                        },
+                        {
+                            "name": "spring-expression",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\ASUS\\.m2\\repository\\org\\springframework\\spring-expression\\6.2.2\\spring-expression-6.2.2-sources.jar"
+                        }
+                    ]
+                }
+            ]
+        },
+        "tags": [
+            "library"
+        ]
+    }
+}
